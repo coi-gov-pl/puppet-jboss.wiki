@@ -6,43 +6,43 @@ This Wiki describes JBoss module in greater detail then main README.md file does
 
 Those classes are main module classes, that handles most of the typical workflow. Use them to install the main porduct - JBoss or Wildfly.
 
-* [`jboss`](classes/jboss) - Main JBoss class, installs and configures JBoss or Wildfly.
+* [`jboss`](classes-jboss) - Main JBoss class, installs and configures JBoss or Wildfly.
 
 ### Configure classes
 
 Those classes are here to configure your JBoss/Wildfly instance.
 
-* [`jboss::domain::controller`](classes/domain-controller) - This class will setup JBoss server to run as controller of the domain.
-* [`jboss::domain::node`](classes/domain-node) - This class will setup JBoss server to run as node of the domain.
+* [`jboss::domain::controller`](classes-domain-controller) - This class will setup JBoss server to run as controller of the domain.
+* [`jboss::domain::node`](classes-domain-node) - This class will setup JBoss server to run as node of the domain.
 
 ### Application defined types
 
 Application defined types are here to be directly expected by applications running on your application server. Most likely to written by application developers.
 
-* [`jboss::datasource`](defines/datasource) - This defined type can be used to add and remove JBoss data sources.
-* [`jboss::jmsqueue`](defines/jmsqueue) - Use this defined type to add and remove JBoss JMS Queues.
-* [`jboss::clientry`](defines/clientry) - This define can be used to add or remove any JBoss CLI entry.
-* [`jboss::resourceadapter`](defines/resourceadapter) - This defined type can add and remove JBoss resource adapters.
-* [`jboss::securitydomain`](defines/securitydomain) - This defined type can manage JBoss security domains.
-* [`jboss::module`](defines/module) - This defined type can assemble JBoss modules and install them, that applications can use them.
+* [`jboss::datasource`](defines-datasource) - This defined type can be used to add and remove JBoss data sources.
+* [`jboss::jmsqueue`](defines-jmsqueue) - Use this defined type to add and remove JBoss JMS Queues.
+* [`jboss::clientry`](defines-clientry) - This define can be used to add or remove any JBoss CLI entry.
+* [`jboss::resourceadapter`](defines-resourceadapter) - This defined type can add and remove JBoss resource adapters.
+* [`jboss::securitydomain`](defines-securitydomain) - This defined type can manage JBoss security domains.
+* [`jboss::module`](defines-module) - This defined type can assemble JBoss modules and install them, that applications can use them.
 
 ### Technical defined types
 
 Technical defined types will be most likely used by system administrators to configure JBoss application servers to theirs needs.
 
-* [`jboss::deploy`](defines/deploy) - This defined type can deploy and undeploy artifacts to JBoss server and server groups.
-* [`jboss::user`](defines/users) - Use this defined type to add and remove JBoss management and application users.
-* [`jboss::interface`](defines/interface) - This defined type can be used to manage JBoss host interface configuration.
-* [`jboss::domain::server`](defines/domain-server) - This defined type can be used to add and remove virtual servers and ensure that given server is running or not.
-* [`jboss::domain::servergroup`](defines/domain-servergroup) - This defined type can be used to create and remove domain server groups and configure theirs memory settings and JVM options.
+* [`jboss::deploy`](defines-deploy) - This defined type can deploy and undeploy artifacts to JBoss server and server groups.
+* [`jboss::user`](defines-users) - Use this defined type to add and remove JBoss management and application users.
+* [`jboss::interface`](defines-interface) - This defined type can be used to manage JBoss host interface configuration.
+* [`jboss::domain::server`](defines-domain-server) - This defined type can be used to add and remove virtual servers and ensure that given server is running or not.
+* [`jboss::domain::servergroup`](defines-domain-servergroup) - This defined type can be used to create and remove domain server groups and configure theirs memory settings and JVM options.
 
 ### Logging configuration defined types
 
 Logging configuration defined types are wrappers for `jboss::clientry` type, being written for ease of use for system administrators.
 
-* [`jboss::logging::root`](defines/logging-root) - This defined type can be used to manage JBoss root logger easily.
-* [`jboss::logging::logger`](defines/logging-logger) - This defined type can be used to manage  named loggers.
-* [`jboss::logging::console`](defines/logging-console) - This defined type can be used to manage console handlers for logging.
-* [`jboss::logging::file`](defines/logging-file) - This defined type can be used to manage periodic  rotating file handlers.
-* [`jboss::logging::async`](defines/logging-async) - This defined type can be used to manage asynchronous file handlers.
-* [`jboss::logging::syslog`](defines/logging-syslog) - This defined type can be used to manage syslog handlers.
+* [`jboss::logging::root`](defines-logging-root) - This defined type can be used to manage JBoss root logger easily.
+* [`jboss::logging::logger`](defines-logging-logger) - This defined type can be used to manage  named loggers.
+* [`jboss::logging::console`](defines-logging-console) - This defined type can be used to manage console handlers for logging.
+* [`jboss::logging::file`](defines-logging-file) - This defined type can be used to manage periodic  rotating file handlers.
+* [`jboss::logging::async`](defines-logging-async) - This defined type can be used to manage asynchronous file handlers.
+* [`jboss::logging::syslog`](defines-logging-syslog) - This defined type can be used to manage syslog handlers.
