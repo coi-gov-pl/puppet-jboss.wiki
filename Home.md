@@ -6,13 +6,13 @@ This Wiki describes JBoss module in greater detail then main README.md file does
 
 Those classes are main module classes, that handles most of the typical workflow. Use them to install the main porduct - JBoss or Wildfly.
 
-* [`jboss`](classes-jboss) - Main JBoss class, installs and configures JBoss or Wildfly.
+* [`jboss`](The-jboss-install-class) - Main JBoss class, installs and configures JBoss or Wildfly.
 
 ### Configure classes
 
 Those classes are here to configure your JBoss/Wildfly instance.
 
-* [`jboss::domain::controller`](classes-domain-controller) - This class will setup JBoss server to run as controller of the domain.
+* [`jboss::domain::controller`](The-jboss-domain-controller-configure-class) - This class will setup JBoss server to run as controller of the domain.
 * [`jboss::domain::node`](classes-domain-node) - This class will setup JBoss server to run as node of the domain.
 
 ### Application defined types
