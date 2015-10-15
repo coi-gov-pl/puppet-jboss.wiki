@@ -15,7 +15,7 @@ jboss::jmsqueue { 'app-mails':
 
 **Parameters for `jboss::jmsqueue`:**
 
-This type uses [JBoss module standard metaparameters](https://github.com/coi-gov-pl/puppet-jboss/wiki/jboss-module-standard-metaparameters)
+This type uses [JBoss module standard metaparameters](https://github.com/coi-gov-pl/puppet-jboss/wiki/JBoss-module-standard-metaparameters)
 
 #### `entries` parameter
 
