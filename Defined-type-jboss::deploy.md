@@ -3,10 +3,10 @@
 This defined type can be used to deploy and undeploy standard Java artifacts to JBoss server
 
 ```puppet
-jboss::deploy { 'kickass-app':
+jboss::deploy { 'foobar-app':
   ensure      => 'present',
-  servergroup => 'kickass-group',
-  path        => '/usr/src/kickass-app-1.0.0.war',
+  servergroup => 'foobar-group',
+  path        => '/usr/src/foobar-app-1.0.0.war',
 }
 ```
 
