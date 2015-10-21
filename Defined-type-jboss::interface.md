@@ -3,7 +3,7 @@
 This defined type can be used to setup JBoss interfaces. It can add, remove or change
 existing interfaces.
 
-More info about interfaces may be found here: https://docs.jboss.org/author/display/WFLY9/Interfaces+and+ports
+More info about interfaces may be found here: https://docs.jboss.org/author/display/WFLY8/Interfaces+and+ports
 
 ```puppet
 jboss::interface { 'public':
