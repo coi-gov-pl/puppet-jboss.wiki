@@ -31,7 +31,7 @@ Application defined types are here to be directly expected by applications runni
 Technical defined types will be most likely used by system administrators to configure JBoss application servers to theirs needs.
 
 * [`jboss::deploy`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::deploy) - This defined type can deploy and undeploy artifacts to JBoss server and server groups.
-* [`jboss::user`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::users) - Use this defined type to add and remove JBoss management and application users.
+* [`jboss::user`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::user) - Use this defined type to add and remove JBoss management and application users.
 * [`jboss::interface`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::interface) - This defined type can be used to manage JBoss host interface configuration.
 * [`jboss::domain::server`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::domain::server) - This defined type can be used to add and remove virtual servers and ensure that given server is running or not.
 * [`jboss::domain::servergroup`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::domain::servergroup) - This defined type can be used to create and remove domain server groups and configure theirs memory settings and JVM options.
