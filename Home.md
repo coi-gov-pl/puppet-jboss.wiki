@@ -33,16 +33,16 @@ Technical defined types will be most likely used by system administrators to con
 * [`jboss::deploy`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::deploy) - This defined type can deploy and undeploy artifacts to JBoss server and server groups.
 * [`jboss::user`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::users) - Use this defined type to add and remove JBoss management and application users.
 * [`jboss::interface`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::interface) - This defined type can be used to manage JBoss host interface configuration.
-* [`jboss::domain::server`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::domain-server) - This defined type can be used to add and remove virtual servers and ensure that given server is running or not.
-* [`jboss::domain::servergroup`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::domain-servergroup) - This defined type can be used to create and remove domain server groups and configure theirs memory settings and JVM options.
+* [`jboss::domain::server`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::domain::server) - This defined type can be used to add and remove virtual servers and ensure that given server is running or not.
+* [`jboss::domain::servergroup`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::domain::servergroup) - This defined type can be used to create and remove domain server groups and configure theirs memory settings and JVM options.
 
 ### Logging configuration defined types
 
 Logging configuration defined types are wrappers for `jboss::clientry` type, being written for ease of use for system administrators.
 
-* [`jboss::logging::root`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging-root) - This defined type can be used to manage JBoss root logger easily.
-* [`jboss::logging::logger`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging-logger) - This defined type can be used to manage  named loggers.
-* [`jboss::logging::console`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging-console) - This defined type can be used to manage console handlers for logging.
-* [`jboss::logging::file`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging-file) - This defined type can be used to manage periodic  rotating file handlers.
-* [`jboss::logging::async`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging-async) - This defined type can be used to manage asynchronous file handlers.
-* [`jboss::logging::syslog`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging-syslog) - This defined type can be used to manage syslog handlers.
+* [`jboss::logging::root`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging::root) - This defined type can be used to manage JBoss root logger easily.
+* [`jboss::logging::logger`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging::logger) - This defined type can be used to manage  named loggers.
+* [`jboss::logging::console`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging::console) - This defined type can be used to manage console handlers for logging.
+* [`jboss::logging::file`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging::file) - This defined type can be used to manage periodic  rotating file handlers.
+* [`jboss::logging::async`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging::async) - This defined type can be used to manage asynchronous file handlers.
+* [`jboss::logging::syslog`](https://github.com/coi-gov-pl/puppet-jboss/wiki/defined-type-jboss::logging::syslog) - This defined type can be used to manage syslog handlers.
