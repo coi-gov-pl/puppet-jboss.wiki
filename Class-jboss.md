@@ -71,7 +71,7 @@ The filesystem group to be used as a owner of JBoss files. By default it is equa
 
 #### `download_url`
 
-The download URL from which JBoss zip file will be downloaded. Be default it is equal to `http://download.jboss.org/<product>/<version>/<product>-<version>.zip`
+The download URL from which JBoss zip file will be downloaded. By default it is equal to `http://download.jboss.org/<product>/<version>/<product>-<version>.zip`
 
 #### `java_autoinstall`
 
