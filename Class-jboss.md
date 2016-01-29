@@ -33,7 +33,7 @@ class jboss (
   $jboss_user       = $jboss::params::jboss_user,
   $jboss_group      = $jboss::params::jboss_group,
   $version          = $jboss::params::version,
-  $download_url     = "${jboss::params::download_urlbase}/${product}/${version}/${product}-${version}.zip",
+  $download_url     = $jboss::params::download_url,
   $java_autoinstall = $jboss::params::java_autoinstall,
   $java_version     = $jboss::params::java_version,
   $java_package     = $jboss::params::java_package,
@@ -71,7 +71,9 @@ The filesystem group to be used as a owner of JBoss files. By default it is equa
 
 #### `download_url`
 
-The download URL from which JBoss zip file will be downloaded. By default it is equal to `http://download.jboss.org/<product>/<version>/<product>-<version>.zip`
+The complete download URL from which JBoss zip file will be downloaded. By default it is equal to `http://download.jboss.org/<product>/<version>/<product>-<version>.zip`. You can also change just the URL base (the `http://download.jboss.org` part) by setting `jboss::params::download_urlbase` Hiera key.
+
+Applicable Hiera keys: `jboss::params::download_url`, `jboss::params::download_urlbase`
 
 #### `java_autoinstall`
 
